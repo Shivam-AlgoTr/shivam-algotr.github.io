@@ -13,9 +13,9 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Shivam Bhatnagar — Credit & Regulatory Analyst",
+  title: "Shivam Bhatnagar — Finance Professional",
   description:
-    "Frankfurt-based finance professional turning regulatory, liquidity and portfolio data into decision-ready credit insight. Experience across Deutsche Börse, Clearstream and KfW Capital.",
+    "Frankfurt-based finance professional spanning financial analysis, regulation, investments and advisory. Experience across Deutsche Börse, Clearstream, KfW Capital and Egon Zehnder.",
 };
 
 export default function RootLayout({

@@ -8,7 +8,7 @@ import Reveal from "./Reveal";
 const items = [
   {
     q: "What kind of roles are you looking for?",
-    a: "Credit risk, regulatory reporting and portfolio monitoring roles in corporate banking, asset management or financial market infrastructure — ideally in the Frankfurt Rhine-Main area.",
+    a: "Financial analysis, regulatory affairs, investment monitoring or advisory roles across banking, asset management, market infrastructure and consulting — ideally in the Frankfurt Rhine-Main area.",
   },
   {
     q: "Which tools and frameworks do you work with?",

@@ -7,12 +7,13 @@ export default function Footer() {
       <div className="mx-auto max-w-6xl px-4 py-16 sm:px-6 sm:py-24">
         <Reveal>
           <h2 className="max-w-2xl text-xl sm:text-2xl font-semibold tracking-tight">
-            Looking for an analyst who can bridge regulation, credit and data?
+            Looking for a finance professional who can bridge markets,
+            regulation and data?
           </h2>
           <p className="mt-4 max-w-xl text-base text-zinc-400">
-            I&apos;m happy to talk about credit risk, regulatory reporting or
-            portfolio monitoring roles — or just to compare notes on Basel and
-            supervisory data.
+            I&apos;m happy to talk about roles in financial analysis,
+            regulation, investments or advisory — or just to compare notes on
+            European financial markets.
           </p>
           <div className="mt-8 flex flex-col gap-3 sm:flex-row">
             <a

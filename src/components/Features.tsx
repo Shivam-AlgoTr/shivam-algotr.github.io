@@ -7,18 +7,18 @@ import Reveal from "./Reveal";
 const features = [
   {
     icon: ShieldCheck,
-    title: "Credit risk & regulatory analysis",
-    body: "Basel-aligned reviews and supervisory reporting: LCR, TCR, LR and Large Exposure validation, plus break analysis across FINREP, COREP, IRRBB, MSMR and AnaCredit — with 100% on-time Bundesbank/ECB submissions.",
+    title: "Financial & regulatory analysis",
+    body: "Supervisory reporting under CRR and IFRS — FINREP, COREP, IRRBB and AnaCredit — daily ratio monitoring with breach escalation, and EU/UK policy research feeding position papers shared with regulators and politicians.",
   },
   {
     icon: BarChart3,
     title: "Dashboards & data analytics",
-    body: "Executive dashboards in Power BI translating regulatory metrics into clear insights for senior stakeholders, backed by Python modelling, SQL reconciliation and R — built to speed up variance analysis and credit reviews.",
+    body: "Executive dashboards in Power BI translating complex metrics into clear insights for senior stakeholders, backed by Python modelling, SQL reconciliation and R — including exploring AI frameworks to sharpen analytical and research processes.",
   },
   {
     icon: TrendingUp,
-    title: "Fund & portfolio monitoring",
-    body: "Performance, liquidity and risk assessment across 120+ VC funds and 2,500+ portfolio companies at KfW Capital — modelling capital calls, NAVs and distributions to sharpen liquidity forecasting and exposure evaluation.",
+    title: "Investments & advisory",
+    body: "Performance, liquidity and risk assessment across 120+ VC funds and 2,500+ portfolio companies at KfW Capital, plus private equity and leadership advisory at Egon Zehnder — from the Warburg Pincus retainer to compensation benchmarking and due diligence.",
   },
 ];
 

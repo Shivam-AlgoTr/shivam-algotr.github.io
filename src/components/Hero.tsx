@@ -28,25 +28,24 @@ export default function Hero() {
           {...item(0)}
           className="mb-6 inline-flex items-center gap-2 rounded-lg bg-primary-100 px-3 py-1.5 text-sm font-medium text-primary-700"
         >
-          Credit & Regulatory Analyst · Frankfurt am Main
+          Finance Professional · Frankfurt am Main
         </m.p>
 
         <m.h1
           {...lcpSafe(0.08)}
           className="text-2xl sm:text-3xl font-bold tracking-tight text-zinc-900"
         >
-          Turning regulatory and portfolio data into decision-ready credit
-          insight
+          Turning complex financial data into decision-ready insight
         </m.h1>
 
         <m.p
           {...lcpSafe(0.16)}
           className="mx-auto mt-6 max-w-2xl text-base sm:text-lg text-zinc-600"
         >
-          I&apos;m Shivam — a finance professional with 2+ years across
-          Deutsche Börse, Clearstream and KfW Capital, supporting Basel-aligned
-          reviews, supervisory reporting and portfolio monitoring for corporate
-          banking and supervisory stakeholders.
+          I&apos;m Shivam — a finance professional with experience across
+          Deutsche Börse, Clearstream, KfW Capital and Egon Zehnder, spanning
+          EU regulation, supervisory reporting, investment monitoring and
+          leadership advisory for senior stakeholders.
         </m.p>
 
         <m.div

@@ -5,13 +5,13 @@ const roles = [
     org: "Deutsche Börse AG",
     title: "Working Student — Analysis & Regulation, Market Data + Services",
     period: "04/2026 – present · Eschborn",
-    body: "Regulatory monitoring framework screening 20+ EU/UK sources weekly; management-ready briefings and research inputs for EU policy engagement.",
+    body: "Screening EU and UK regulatory developments across market data and the digital economy; presenting findings to MD+S management; research underpinning fact-based position papers shared with EU regulators — and exploring how AI frameworks can improve analytical processes.",
   },
   {
     org: "Clearstream Europe AG",
     title: "Intern — Supervisory Projects & IREF Reporting",
     period: "07/2025 – 03/2026 · Eschborn",
-    body: "Validated LCR, TCR, LR and Large Exposure datasets for Bundesbank/ECB; reconciled breaks across FINREP, COREP, IRRBB, MSMR and AnaCredit; built executive dashboards for special credit reviews.",
+    body: "Monitored daily regulatory ratios (LCR, TCR, Large Exposures) for CEU and CH entities with timely breach escalation; FINREP, COREP, IRRBB, MSMR and AnaCredit submissions under CRR and IFRS; reconciliations and audit trails supporting internal and PwC audits; CRR3 implementation.",
   },
   {
     org: "KfW Capital GmbH",
@@ -23,7 +23,7 @@ const roles = [
     org: "Egon Zehnder International",
     title: "Business Analyst — Financial Services & Private Equity",
     period: "06/2022 – 06/2023 · Mumbai",
-    body: "Due-diligence analysis for leadership mandates; compensation and ESOP benchmarking models; deal-intelligence trackers covering USD 30M+ in transactions.",
+    body: "End-to-end project management and business development for financial services clients; managed the annual retainer for Warburg Pincus; leadership due diligence for the M&A of two major Indian private-sector banks; compensation and ESOP benchmarking for CEOs at eClerx, IndiGrid and IndusInd Bank; core team on CEO/CXO succession mandates.",
   },
 ];
 
